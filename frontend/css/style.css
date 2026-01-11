@@ -1,0 +1,121 @@
+/* ========== GLOBAL ========== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #020617;
+  color: #e5f3ff;
+}
+
+/* ========== HEADER ========== */
+header {
+  text-align: center;
+  padding: 12px;
+  background: #020b16;
+  border-bottom: 1px solid #00eaff;
+}
+
+header h1 {
+  color: #00eaff;
+  margin: 0;
+}
+
+header p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+}
+
+/* ========== CONTROLS (SEARCH AREA) ========== */
+.controls {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+}
+
+/* ========== MAIN LAYOUT ========== */
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  padding: 12px;
+  align-items: start; /* 🔥 prevents vertical stretching */
+}
+
+/* ========== LEFT SIDE (MAP + RESULTS) ========== */
+.left {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========== MAP ========== */
+#map {
+  height: 350px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+/* ========== RESULTS (PAGE SCROLLS, NOT THIS) ========== */
+#results {
+  /* ❌ NO fixed height */
+  /* ❌ NO overflow here */
+}
+
+/* ========== RESULT CARD ========== */
+.place {
+  background: #020b16;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border-left: 4px solid #00eaff;
+}
+
+/* ========== CHATBOX (FIXED HEIGHT + INTERNAL SCROLL) ========== */
+.chatbox {
+  position: sticky; /* 🔥 stays visible */
+  top: 12px; /* 🔥 sticks below header */
+  height: calc(100vh - 120px); /* 🔥 fixed height */
+  background: #020b16;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========== CHAT TITLE ========== */
+.chatbox h3 {
+  color: #00eaff;
+  margin: 0 0 10px 0;
+}
+
+/* ========== CHAT MESSAGES (ONLY THIS SCROLLS) ========== */
+#chatMessages {
+  flex: 1;
+  overflow-y: auto; /* ✅ chat scroll */
+  padding-right: 6px;
+  margin-bottom: 10px;
+}
+
+/* ========== CHAT INPUT ========== */
+.chat-input {
+  display: flex;
+  gap: 6px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.chat-input button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #00eaff;
+  cursor: pointer;
+  font-weight: bold;
+}

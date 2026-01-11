@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Fort Kochi",
+    "category": "heritage",
+    "cost": 500,
+    "duration": 1,
+    "coordinates": [76.2422, 9.9656]
+  },
+  {
+    "name": "Cherai Beach",
+    "category": "beach",
+    "cost": 800,
+    "duration": 1,
+    "coordinates": [76.1794, 10.1416]
+  },
+  {
+    "name": "Athirapilly Waterfalls",
+    "category": "nature",
+    "cost": 2000,
+    "duration": 1,
+    "coordinates": [76.57, 10.285]
+  },
+  {
+    "name": "Munnar",
+    "category": "hill",
+    "cost": 4500,
+    "duration": 2,
+    "coordinates": [77.0601, 10.0889]
+  },
+  {
+    "name": "Kashi Art Café",
+    "category": "cafe",
+    "cost": 600,
+    "duration": 1,
+    "coordinates": [76.242, 9.965]
+  },
+  {
+    "name": "Subhash Park",
+    "category": "park",
+    "cost": 100,
+    "duration": 1,
+    "coordinates": [76.277, 9.9816]
+  },
+  {
+    "name": "Lulu Mall",
+    "category": "shopping",
+    "cost": 1500,
+    "duration": 1,
+    "coordinates": [76.3187, 10.0253]
+  },
+  {
+    "name": "Kayees Rahmathulla Café",
+    "category": "food",
+    "cost": 400,
+    "duration": 1,
+    "coordinates": [76.2811, 9.9735]
+  }
+]
